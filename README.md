@@ -47,3 +47,7 @@ DATA_DIR=./data READARR_KEY=... python app.py
 - The app listens on `0.0.0.0:8484` over plain HTTP. Put it behind a reverse proxy with TLS if you expose it.
 - `DATA_DIR` holds the user database and the session secret (`.secret`). Keep it private and out of git.
 - Registration is open. After creating your admin account, restrict access at the proxy if you don't want strangers signing up.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
