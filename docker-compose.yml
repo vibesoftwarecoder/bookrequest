@@ -1,0 +1,9 @@
+services:
+  bookrequest:
+    build: .
+    ports:
+      - "8484:8484"
+    env_file: .env
+    volumes:
+      - ./data:/data
+    restart: unless-stopped

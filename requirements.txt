@@ -1,0 +1,4 @@
+flask
+requests
+bcrypt
+beautifulsoup4
